@@ -1,4 +1,4 @@
-Erkannte Felder (2026-11-28):
+Erkannte Felder (2026-11-29):
 idProduct
 idCategory
 avg
