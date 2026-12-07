@@ -1,4 +1,4 @@
-Erkannte Felder (2026-12-06):
+Erkannte Felder (2026-12-07):
 idProduct
 name
 idCategory
